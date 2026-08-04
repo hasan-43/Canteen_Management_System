@@ -5,3 +5,34 @@
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# PHP / Composer
+/vendor/
+/composer.lock
+
+# Environment files
+.env
+.env.local
+
+# IDEs and editors
+/.idea/
+/.vscode/
+
+# Logs
+*.log
+
+# Node
+node_modules/
+
+# Ignore runtime uploads/temp
+/uploads/
+/tmp/
+
+# Build artifacts
+/dist/
+
+# Ignore user-specific files
+*.user
+
+# Database dumps (uncomment if you want to exclude large SQL files)
+# /Database/
